@@ -60,10 +60,10 @@ is below its level 2 because two cells were transposed, a drop table whose weigh
 ## What it deliberately does not do
 
 **It does not decide whether the numbers are good.** A weapon doing 310 damage on a 2.6
-second cooldown passes every rule here. Whether that is balanced is a design judgement
+second cooldown passes every rule here. Whether that is balanced is a design judgment
 and this tool has no opinion. It checks that the data says what it claims to say.
 
-**It does not fix anything.** No rewriting, no normalising, no "helpfully" coercing a
+**It does not fix anything.** No rewriting, no normalizing, no "helpfully" coercing a
 value and carrying on. The data is read and reported on, never written.
 
 **It does not infer the schema from the data.** An inferred schema passes whatever it was
